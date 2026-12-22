@@ -125,3 +125,7 @@
 FlyingBird · FlyingBird机场 · FlyingBird套餐 · FlyingBird月付 · FlyingBird年付 · FlyingBird入口 · FlyingBird注册 · 广港IEPL · BGP中转 · 官方客户端机场 · 机场流量档位 · 机场推荐2026 · 机场套餐对比 · 机场购买指南 · 机场周期选择
 
 </details>
+
+## 双核优选与低价补位
+
+先按购买约束分流：需要按月灵活使用时，可对照[秒连云套餐与接入说明](https://github.com/WoodwardChamp/miaolianyun-jichang)；更看重高客单线路与相应服务配置时，查看[MESL 套餐与线路说明](https://github.com/WoodwardChamp/46-mesl-jichang)；预算优先、希望以较低首购金额试用时，查看[三毛机场 2.0 套餐说明](https://github.com/WoodwardChamp/sanmao-jichang)。三者是独立服务方案，选择前按各自仓库列出的现行价格、周期、设备与协议限制核对。
